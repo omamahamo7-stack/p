@@ -1,0 +1,27 @@
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("logo.png") center;
+  opacity: 0.2;
+  z-index: -1;
+}
+.nav-color{
+    background-color: #FF9D23;
+}
+.nav-link{
+    color: #5B7E3C;
+}
+.btn1{
+    background-color: #5B7E3C;
+}
+.form{
+    margin-left: 20%;
+    margin-right: 20%;
+    border-radius: 20px;
+    
+}
+h1{
+    text-align: center;
+    color: #5B7E3C;
+}
